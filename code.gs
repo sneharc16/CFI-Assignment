@@ -1,5 +1,5 @@
 // ============================================================
-// CFI HIRING TRACKER — FINAL FIXED VERSION
+// CFI HIRING TRACKER
 // ============================================================
 
 const SHEET_NAME     = "Candidates";
